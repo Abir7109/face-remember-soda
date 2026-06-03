@@ -1,6 +1,7 @@
 fastapi
 uvicorn
-face_recognition
+insightface
+opencv-python-headless
 numpy
 Pillow
 python-multipart
