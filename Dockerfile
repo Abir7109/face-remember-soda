@@ -1,8 +1,8 @@
 FROM python:3.11-slim
 
-# OpenCV (used internally by insightface) needs these system libs
+# opencv-python (required by insightface) needs these system libraries
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    libgl1-mesa-glx libglib2.0-0 libxcb1 libxext6 \
+    libgl1 libglib2.0-0 libxcb1 libxext6 libsm6 libice6 libxrender1 \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
